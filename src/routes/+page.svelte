@@ -6,7 +6,7 @@
   const user = {
     name: 'The Matcha Kyoto Purwakarta',
     bio: 'Let\'s Getting Your Daily Dose of Tea Riffic',
-    avatarUrl: 'https://cdn.discordapp.com/attachments/1483623416966942834/1483623501477707806/Desain_2.jpg?ex=69bb438f&is=69b9f20f&hm=b816382902e7173b22b7a254602ce78a0df811fbfe0d730f2c23b57b55482166&'
+    avatarUrl: 'https://media.discordapp.net/attachments/1483623416966942834/1483623501477707806/Desain_2.jpg?ex=6a1d7b4f&is=6a1c29cf&hm=712ea9caf99285292ac77c6fbef7b43be477f91769cb2922e22c6a42595e4735&=&format=webp&width=805&height=1006'
   };
 
   const links = [
